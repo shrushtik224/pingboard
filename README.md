@@ -219,7 +219,6 @@ Things I learned about working with it:
 - **What I verified independently:** I read `checker.js` and `scheduler.js` and confirmed the scheduler has an overlap guard but "Check now" does not share it, so the race is possible but narrow. Code0 said redirects cause errors; FILL IN: what you saw when testing a redirecting URL, for example "it is recorded as DOWN with 'Expected 200, got 301' because all statuses are accepted by `validateStatus`, which is intentional for SSRF safety".
 - **Outcome:** No code changes. I documented the race window and the non-atomic writes under Known Limitations.
 
-FILL IN OPTIONAL: if you completed Task 4 (auth review) or Task 5 (React review), add them here in the same format. Delete this line either way.
 
 ---
 
