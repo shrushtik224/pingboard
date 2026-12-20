@@ -177,7 +177,7 @@ Major workflows were tested manually, locally and on the deployed app:
 ## 7. Screenshots
 
 **Dashboard with an UP and a DOWN monitor**
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.png)"C:\Users\ASUS\OneDrive\Attachments\Pictures\Screenshots\Screenshot 2026-12-21 000400.png"
 
 **Monitor details with response-time chart**
 ![Monitor details](screenshots/details.png)
