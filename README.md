@@ -177,10 +177,11 @@ Major workflows were tested manually, locally and on the deployed app:
 ## 7. Screenshots
 
 **Dashboard with an UP and a DOWN monitor**
-<img width="1787" height="992" alt="Screenshot 2026-12-21 000253" src="https://github.com/user-attachments/assets/8df4d0b2-01b3-4bbb-8e32-946e00414a45" />
+<img width="1817" height="987" alt="Screenshot 2026-12-21 000400" src="https://github.com/user-attachments/assets/64a08928-e2f8-4320-b85e-11915e567832" />
+
 
 **Monitor details with response-time chart**
-<img width="1817" height="987" alt="Screenshot 2026-12-21 000400" src="https://github.com/user-attachments/assets/64a08928-e2f8-4320-b85e-11915e567832" />
+<img width="1787" height="992" alt="Screenshot 2026-12-21 000253" src="https://github.com/user-attachments/assets/8df4d0b2-01b3-4bbb-8e32-946e00414a45" />
 
 **SSRF protection rejecting an internal address**
 <img width="1822" height="992" alt="Screenshot 2026-12-21 000417" src="https://github.com/user-attachments/assets/59cba444-9dd3-4d2f-b722-4c91658772a8" />
