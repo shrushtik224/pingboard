@@ -12,3 +12,5 @@ const monitorSchema = new mongoose.Schema({
   lastResponseTime: Number,
 }, { timestamps: true });
 module.exports = mongoose.model('Monitor', monitorSchema);
+
+
